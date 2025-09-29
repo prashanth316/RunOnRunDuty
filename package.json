@@ -1,0 +1,10 @@
+{
+  "name": "radix-onrunduty",
+  "version": "1.0.0",
+  "main": "RunOnRunDuty/index.js",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "@azure/storage-blob": "^12.14.1"
+  }
+}
